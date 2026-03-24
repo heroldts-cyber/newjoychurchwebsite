@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joy International Church</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --primary:#8B003A;
+  --accent:#C2185B;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#000;
+  color:white;
+}
+
+/* NAV */
+nav{
+  position:fixed;
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 30px;
+  background:rgba(0,0,0,0.8);
+  z-index:1000;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.logo img{
+  height:40px;
+}
+
+nav ul{
+  display:flex;
+  gap:20px;
+  list-style:none;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+}
+
+nav a:hover{
+  color:var(--accent);
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  background:
+  linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)),
+  url('https://images.unsplash.com/photo-1507692049790-de58290a4334');
+  background-size:cover;
+}
+
+.hero h1{
+  font-size:3rem;
+}
+
+.btn{
+  padding:12px 25px;
+  background:var(--primary);
+  border:none;
+  color:white;
+  margin-top:20px;
+  cursor:pointer;
+}
+
+.btn:hover{
+  background:var(--accent);
+}
+
+/* SECTION */
+section{
+  padding:80px 30px;
+  text-align:center;
+}
+
+/* CARDS */
+.cards{
+  display:flex;
+  flex-wrap:wrap;
+  gap:20px;
+  justify-content:center;
+}
+
+.card{
+  background:#141414;
+  padding:30px;
+  width:250px;
+  border-radius:10px;
+  border-top:4px solid var(--primary);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+/* LIVE */
+iframe{
+  width:90%;
+  max-width:800px;
+  height:400px;
+  border:none;
+  border-radius:10px;
+}
+
+/* WHATSAPP */
+.whatsapp{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25D366;
+  padding:15px;
+  border-radius:50%;
+  font-size:22px;
+  color:white;
+  text-decoration:none;
+}
+
+/* FOOTER */
+footer{
+  background:#000;
+  padding:30px;
+  text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">
+    <img src="logo.png">
+    <b>JOY CHURCH</b>
+  </div>
+
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#ministries">Ministries</a></li>
+    <li><a href="#live">Live</a></li>
+    <li><a href="#give">Give</a></li>
+  </ul>
+</nav>
+
+<div class="hero" id="home">
+  <div>
+    <h1>Faith • Hope • Love</h1>
+    <p>Welcome to Joy International Church</p>
+    <button class="btn">Join Us</button>
+  </div>
+</div>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>Raising a generation of power, faith and purpose.</p>
+</section>
+
+<section id="ministries">
+  <h2>Our Ministries</h2>
+  <div class="cards">
+    <div class="card">Youth Ministry</div>
+    <div class="card">Women Ministry</div>
+    <div class="card">Outreach</div>
+  </div>
+</section>
+
+<section id="live">
+  <h2>Live Service</h2>
+  <iframe src="https://www.youtube.com/embed/live_stream?channel=YOUR_CHANNEL_ID"></iframe>
+</section>
+
+<section id="give">
+  <h2>Give</h2>
+  <p>Support the mission of God</p>
+
+  <form action="https://www.payfast.co.za/eng/process" method="post">
+    <input type="hidden" name="merchant_id" value="YOUR_ID">
+    <input type="hidden" name="merchant_key" value="YOUR_KEY">
+    <input type="hidden" name="amount" value="100">
+    <button class="btn">Give via PayFast</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Joy International Church</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/27700000000">💬</a>
+
+</body>
+</html>
